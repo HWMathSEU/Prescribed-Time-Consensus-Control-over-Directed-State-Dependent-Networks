@@ -15,21 +15,21 @@ over directed state-dependent communication networks.
 ```
 .
 ├── example1/                # First-order MASs (Theorem 1, protocol (8))
-│   ├── fig2x1.m              # Fig. 2 (left):  first-coordinate trajectories x_{i1}
-│   ├── fig2x2.m              # Fig. 2 (right): second-coordinate trajectories x_{i2}
+│   ├── fig2x1.m              # Fig. 2 (up):  first-coordinate trajectories x_{i1}
+│   ├── fig2x2.m              # Fig. 2 (down): second-coordinate trajectories x_{i2}
 │   ├── fig3.m                # Fig. 3: edge error norms ||y_i|| with range bounds
 │   ├── fig4.m                # Fig. 4: prescribed-time vs. asymptotic vs. fixed-time
 │   ├── firstconsensus.m      # Prescribed-time first-order protocol (function)
 │   └── fixedconsensus.m      # Fixed-time comparison protocol (function)
 ├── example2/                # Second-order MASs (Theorem 2, protocol (26))
-│   ├── fig5x1.m              # Fig. 5 (left):  first-coordinate trajectories x_{i1}
-│   ├── fig5x2.m              # Fig. 5 (right): second-coordinate trajectories x_{i2}
+│   ├── fig5x1.m              # Fig. 5 (up):  first-coordinate trajectories x_{i1}
+│   ├── fig5x2.m              # Fig. 5 (down): second-coordinate trajectories x_{i2}
 │   ├── fig6.m                # Fig. 6: edge error norms ||y_i||
 │   ├── fig7.m                # Fig. 7: prescribed-time vs. asymptotic schemes
 │   └── secondconsensus.m     # Prescribed-time second-order protocol (function)
 └── example3/                # Heterogeneous MASs (Theorem 3; agents 1–4 second-order, 5–8 first-order)
-    ├── fig8x1.m              # Fig. 8 (left):  first-coordinate trajectories x_{i1}
-    ├── fig8x2.m              # Fig. 8 (right): second-coordinate trajectories x_{i2}
+    ├── fig8x1.m              # Fig. 8 (up):  first-coordinate trajectories x_{i1}
+    ├── fig8x2.m              # Fig. 8 (down): second-coordinate trajectories x_{i2}
     ├── fig9.m                # Fig. 9: edge error norms ||y_i||
     ├── fig10.m               # Fig. 10: prescribed-time vs. asymptotic schemes
     ├── fig11.m               # Fig. 11: convergence under different prescribed times T
